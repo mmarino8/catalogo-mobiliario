@@ -1,0 +1,43 @@
+.catalogo-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  
+}
+
+.catalogo-container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #004f74;
+  
+}
+
+.formulario-producto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+  
+}
+
+.formulario-producto input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ffffff;
+  
+}
+
+.formulario-producto button {
+  background: #004f74;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.formulario-producto button:hover {
+  background: #004f74;
+}

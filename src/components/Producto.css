@@ -1,0 +1,53 @@
+.producto-card {
+    background: #000000;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 8px rgba(255, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .producto-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  }
+  
+  .producto-card h2 {
+    margin: 0 0 10px;
+    color: #004f74;
+    font-size: 1.5rem;
+  }
+  
+  .producto-card p {
+    margin: 5px 0;
+    color: #000000;
+  }
+  
+  .producto-card strong {
+    color: #004f74;
+    font-size: 1.2rem;
+  }
+
+  
+  .producto-card {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+    background: white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .producto-imagen {
+    width: 100%;
+    max-width: 200px;  
+    height: 300px;      
+    object-fit: cover;  
+    border-radius: 8px;
+    margin-bottom: 10px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
